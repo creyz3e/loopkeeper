@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" dark>
+<head><meta charset="utf-8"><title>YouTube</title>
+<style nonce="PAGE">
+  body { margin: 0; background: #fff; color: #0f0f0f; font-family: Roboto, Arial, sans-serif; }
+  html[dark] body { background: #0f0f0f; color: #f1f1f1; }
+  ytd-watch-flexy { display: grid; grid-template-columns: minmax(0, 1fr) 336px; gap: 24px; padding: 24px; max-width: 1400px; margin: auto; }
+  #movie_player video { width: 100%; aspect-ratio: 16/9; border-radius: 12px; display: block; background: #000; }
+  h1 { font-size: 20px; margin: 12px 0 8px; } #below, #movie_player { min-width: 0; }
+  #secondary div { height: 94px; margin-bottom: 8px; border-radius: 8px; background: #8883; }
+  ytd-channel-name a { color: inherit; }
+</style></head>
+<body>
+<ytd-watch-flexy video-id="aaaaaaaaaaa">
+  <div>
+    <div id="movie_player" class="html5-video-player"><video class="html5-main-video"></video></div>
+    <div id="below"><ytd-watch-metadata><h1>Slow Blues Backing Track in A</h1><ytd-channel-name><a>Blue Room Sessions</a></ytd-channel-name></ytd-watch-metadata><input id="comment"></div>
+  </div>
+  <div id="secondary"><div></div><div></div><div></div><div></div></div>
+</ytd-watch-flexy>
+<script nonce="PAGE">
+  const video = document.querySelector("video");
+  let url;
+  window.keys = [];
+  addEventListener("keydown", (e) => window.keys.push(e.key));
+  window.ready = (async () => { url = URL.createObjectURL(await (await fetch("/tone.webm")).blob()); video.src = url; })();
+  // Moves to another video without a page load, the way YouTube does.
+  window.go = async (id, title) => {
+    history.pushState({}, "", id ? "/watch?v=" + id : "/");
+    if (id) {
+      document.querySelector("ytd-watch-flexy").setAttribute("video-id", id);
+      const rate = video.playbackRate; video.src = url; video.playbackRate = rate;
+      document.querySelector("h1").textContent = title;
+    }
+    document.dispatchEvent(new CustomEvent("yt-navigate-finish"));
+  };
+</script>
+</body></html>

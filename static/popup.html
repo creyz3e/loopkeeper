@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Loopkeeper</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header>
+    <img src="icons/48.png" alt="" width="28" height="28">
+    <h1>Your songs</h1>
+    <input id="search" type="search" placeholder="Search" aria-label="Search your songs" hidden>
+  </header>
+  <main>
+    <ul id="songs"></ul>
+    <p id="undo" role="status" hidden><span></span> <button type="button">Undo</button></p>
+    <div id="empty" hidden>
+      <p><strong>No songs yet.</strong> Open a song on YouTube and change its key, speed or loops under the video. It shows up here with everything saved.</p>
+      <a href="https://www.youtube.com/" target="_blank">Open YouTube</a>
+    </div>
+    <p id="none" hidden>No song matches that.</p>
+  </main>
+  <section>
+    <label><input type="checkbox" id="everywhere"> Show the bar under every video</label>
+    <label><input type="checkbox" id="shortcuts"> Use keyboard shortcuts</label>
+  </section>
+  <footer>
+    <button id="export" type="button">Save a backup</button>
+    <button id="import" type="button">Load a backup</button>
+    <input id="file" type="file" accept="application/json,.json" hidden>
+    <span>Made by Crey</span>
+  </footer>
+  <p id="status" role="status" hidden></p>
+  <script src="popup.js"></script>
+</body>
+</html>

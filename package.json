@@ -1,0 +1,25 @@
+{
+  "name": "loopkeeper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Practice music with YouTube: change the key, slow it down, loop the hard parts and keep it all saved for each song.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run tests/unit",
+    "test:e2e": "npm run build && playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "signalsmith-stretch": "^1.3.2"
+  }
+}
