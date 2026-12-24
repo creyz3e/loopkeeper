@@ -11,7 +11,7 @@ Items > New item > upload `loopkeeper-store-upload-0.1.0.zip`. The name and shor
 **Description**
 
 ```
-Loopkeeper adds practice tools under YouTube videos. Change the key, slow the song down and loop the part you're learning. Next time you open that song, everything is the way you left it. It's free, with no account and no ads.
+Loopkeeper adds practice tools under YouTube videos. Change the key, slow the song down and loop the part you're learning. Next time you open that song, everything is the way you left it. Every feature is free, with no account and no ads.
 
 FOR SINGERS AND MUSICIANS
 • Change the key by up to 12 semitones without changing the speed
@@ -39,6 +39,9 @@ GOOD TO KNOW
 PRIVATE
 No account, no ads, no tracking. Everything is saved in your own browser and nothing is sent anywhere.
 
+PROBLEMS OR IDEAS
+Write on the Support tab of this page.
+
 Made by Crey. Not affiliated with YouTube or Google.
 ```
 
@@ -48,7 +51,7 @@ Made by Crey. Not affiliated with YouTube or Google.
 - **Screenshots, in this order:** `1-practice.png`, `2-loops.png`, `3-songs.png`
 - **Small promo tile:** `promo-small.png`
 - **Homepage URL:** `https://loopkeeper-app.pages.dev`
-- **Support URL:** `https://loopkeeper-app.pages.dev/help`
+- **Support URL:** leave it blank, so people get the store's own Support tab, where they can write to you. To turn that on: **Account** page, **Item support**, switch on **Visibility**. Under **Notifications**, switch on **Item support issue received** to get an email for each message.
 - **Mature content:** No
 
 ## 3. Privacy tab

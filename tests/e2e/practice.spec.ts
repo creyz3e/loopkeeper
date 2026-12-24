@@ -117,6 +117,7 @@ test("remembers each song, and keeps other videos normal", async ({ page, contex
 
   const popup = await context.newPage();
   await popup.goto(`chrome-extension://${extensionId}/popup.html`);
+  await expect(popup.getByRole("link", { name: "Report a problem" })).toHaveAttribute("href", /\/help#contact$/);
   await expect(popup.getByRole("listitem")).toHaveCount(1);
   await expect(popup.getByRole("listitem")).toContainText("Slow Blues Backing Track in A");
   await expect(popup.getByRole("listitem")).toContainText("Key +1 · 90% speed · 1 loop");
