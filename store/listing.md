@@ -1,6 +1,6 @@
 # Loopkeeper: Chrome Web Store answers
 
-Copy each block into the matching field. **Put the website online first**, because the store asks for the privacy policy link. Replace `YOUR-SITE` with the address Cloudflare gives you.
+Copy each block into the matching field. The website is online at https://loopkeeper-app.pages.dev, so every link below is ready to paste.
 
 ## 1. Upload
 
@@ -47,8 +47,8 @@ Made by Crey. Not affiliated with YouTube or Google.
 - **Store icon:** `store-icon-128.png`
 - **Screenshots, in this order:** `1-practice.png`, `2-loops.png`, `3-songs.png`
 - **Small promo tile:** `promo-small.png`
-- **Homepage URL:** `https://YOUR-SITE.pages.dev`
-- **Support URL:** `https://YOUR-SITE.pages.dev/help`
+- **Homepage URL:** `https://loopkeeper-app.pages.dev`
+- **Support URL:** `https://loopkeeper-app.pages.dev/help`
 - **Mature content:** No
 
 ## 3. Privacy tab
@@ -77,7 +77,7 @@ Loopkeeper shows its practice bar under the video on YouTube pages, controls tha
 
 **The three statements below it:** these are your own promises to Google. For version 0.1.0 they are accurate: data is not sold or shared, not used for anything unrelated, and not used for credit or lending. Read them, then tick them.
 
-**Privacy policy URL:** `https://YOUR-SITE.pages.dev/privacy`
+**Privacy policy URL:** `https://loopkeeper-app.pages.dev/privacy`
 
 ## 4. Distribution tab
 
