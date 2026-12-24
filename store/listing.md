@@ -11,7 +11,7 @@ Items > New item > upload `loopkeeper-store-upload-0.1.0.zip`. The name and shor
 **Description**
 
 ```
-Loopkeeper adds practice tools under YouTube videos. Change the key, slow the song down and loop the part you're learning. Next time you open that song, everything is the way you left it.
+Loopkeeper adds practice tools under YouTube videos. Change the key, slow the song down and loop the part you're learning. Next time you open that song, everything is the way you left it. It's free, with no account and no ads.
 
 FOR SINGERS AND MUSICIANS
 • Change the key by up to 12 semitones without changing the speed
