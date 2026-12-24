@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Practice music with YouTube: change the key, slow it down, loop the hard parts and keep it all saved for each song.",
-  "license": "UNLICENSED",
+  "license": "GPL-3.0-only",
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",

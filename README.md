@@ -1,10 +1,46 @@
-# Loopkeeper
+<img src="static/icons/128.png" width="64" alt="">
 
-A Chrome extension for practicing music with YouTube: change the key, slow it down, loop the hard parts, and keep it all saved for each song.
+# Loopkeeper: practice music with YouTube
 
-- `npm install`, then `npm run build` makes the extension in `dist/`
-- `npm test` runs the unit tests, `npm run test:e2e` runs it in Chrome on a copy of a YouTube page
-- `node scripts/store.mjs` makes the store and website pictures
-- `site/` is the website (Cloudflare Pages: no build command, output folder `site`)
+A free, open source Chrome extension that adds practice tools under YouTube videos. Change the key, slow the song down and loop the hard part. Next time you open that song, everything is the way you left it.
 
-The pitch shifter is [Signalsmith Stretch](https://signalsmith-audio.co.uk/code/stretch/) (MIT).
+**[Website](https://loopkeeper-app.pages.dev)** · **[Help](https://loopkeeper-app.pages.dev/help)** · **[Privacy](https://loopkeeper-app.pages.dev/privacy)**
+
+![The Loopkeeper bar under a video, with the key raised by two, the speed at 75 percent and three named loops](store/1-practice.png)
+
+## What it does
+
+| | |
+|---|---|
+| **Key** | Up or down by as much as 12 semitones, without changing the speed. Fine tuning for recordings that are slightly off. |
+| **Speed** | From 25% to 200%, without changing the pitch. |
+| **Loops** | Drag across the timeline to mark a part. Name it, adjust it by a tenth of a second, and add a pause between repeats. |
+| **Speed trainer** | Starts a loop slowly and speeds up as you repeat. |
+| **Saved songs** | Key, speed, loops and notes are kept for each song and listed in the popup. You can save them to a backup file. |
+
+## Privacy
+
+Everything stays in your browser. There is no server, no account and no tracking. The extension runs only on www.youtube.com and asks for one permission, `storage`, to remember your songs.
+
+## Known limits
+
+- It works on regular YouTube videos, not on Shorts, live streams or YouTube Music.
+- Only one extension can control a video's sound. Another pitch or volume extension can block the key change.
+
+## Build it yourself
+
+1. Run `npm install` and `npm run build`.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Choose **Load unpacked** and select the `dist` folder.
+
+`npm test` runs the unit tests. `npm run test:e2e` runs the extension in Chrome on a copy of a YouTube page, and measures the key change by its frequency. `site/` is the website, and `node scripts/store.mjs` redraws the pictures.
+
+## Problems and ideas
+
+[Open an issue](https://github.com/creyz3e/loopkeeper/issues), or add **crey_0** on Discord. For a problem, include a link to the video and what you clicked just before it happened.
+
+## License
+
+[GPL-3.0](LICENSE). You can use, change and share the code, but if you share a changed version, you have to share its code under the same license.
+
+The key change uses [Signalsmith Stretch](https://signalsmith-audio.co.uk/code/stretch/) (MIT). Loopkeeper is not affiliated with YouTube or Google.
