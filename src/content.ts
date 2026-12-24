@@ -291,7 +291,15 @@ class App {
       song.loops.sort((a, b) => a.start - b.start);
       song.activeLoop = loop.id;
       this.markedStart = null;
+      this.enterLoop(loop);
     }, "loop");
+  }
+
+  /** Jumps to the start of a loop unless the song is already inside it. */
+  private enterLoop(loop: Loop) {
+    if (!this.video) return;
+    const t = this.video.currentTime;
+    if (t < loop.start || t >= loop.end) this.video.currentTime = loop.start;
   }
 
   private actions: Actions = {
@@ -331,10 +339,7 @@ class App {
         s.activeLoop = s.activeLoop === id ? null : id;
         const loop = s.loops.find((l) => l.id === s.activeLoop);
         this.markedStart = null;
-        if (loop && this.video) {
-          const t = this.video.currentTime;
-          if (t < loop.start || t >= loop.end) this.video.currentTime = loop.start;
-        }
+        if (loop) this.enterLoop(loop);
       }, "loop"),
     toggleLoop: () => {
       const s = this.song;

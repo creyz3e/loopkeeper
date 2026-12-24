@@ -41,6 +41,8 @@ test("drags out a loop, then adjusts it", async ({ page }) => {
   await drag(page, 20, 30);
   const start = page.getByLabel("Loop start");
   await expect(start).toHaveValue(/0:(19\.[89]|20\.[0-2])/);
+  // A new loop starts playing right away, wherever the song was.
+  await expect.poll(() => now(page)).toBeGreaterThan(19.7);
   await drag(page, 30, 40); // the right edge
   await expect(page.getByLabel("Loop end")).toHaveValue(/0:(39\.\d|40\.\d)/);
   await expect(page.locator(".chip")).toHaveCount(1);
