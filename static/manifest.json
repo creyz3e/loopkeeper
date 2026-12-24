@@ -3,7 +3,7 @@
   "name": "Loopkeeper: Change Key, Slow Down & Loop for YouTube",
   "short_name": "Loopkeeper",
   "version": "0.1.0",
-  "description": "Practice music with any YouTube video: change the key, slow it down, loop the hard parts. Every song remembers its own setup.",
+  "description": "Practice music with YouTube videos: change the key, slow it down, loop the hard parts. Every song remembers its own setup.",
   "minimum_chrome_version": "116",
   "permissions": ["storage"],
   "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
