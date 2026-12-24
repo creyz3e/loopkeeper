@@ -4,6 +4,8 @@
 
 A free, open source Chrome extension that adds practice tools under YouTube videos. Change the key, slow the song down and loop the hard part. Next time you open that song, everything is the way you left it.
 
+### [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/loopkeeper-change-key-slo/emiolciadmnhkcojbbpeclkajbhlokjb)
+
 **[Website](https://loopkeeper-app.pages.dev)** · **[Help](https://loopkeeper-app.pages.dev/help)** · **[Privacy](https://loopkeeper-app.pages.dev/privacy)**
 
 ![The Loopkeeper bar under a video, with the key raised by two, the speed at 75 percent and three named loops](store/1-practice.png)
@@ -28,6 +30,8 @@ Everything stays in your browser. There is no server, no account and no tracking
 - Only one extension can control a video's sound. Another pitch or volume extension can block the key change.
 
 ## Build it yourself
+
+Most people should [install it from the store](https://chromewebstore.google.com/detail/loopkeeper-change-key-slo/emiolciadmnhkcojbbpeclkajbhlokjb), which keeps it up to date. To work on the code:
 
 1. Run `npm install` and `npm run build`.
 2. Open `chrome://extensions` and turn on **Developer mode**.
