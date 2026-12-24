@@ -72,7 +72,15 @@ class App {
       this.applyAll();
     }
     if (ad) return;
-    if (this.song?.id !== id) return this.open(id, video);
+    if (this.song?.id !== id) {
+      this.leave();
+      return this.open(id, video);
+    }
+    // Right after an ad, the length can still be the ad's for a moment.
+    if (Number.isFinite(video.duration) && Math.abs(video.duration - this.song.duration) > 0.5) {
+      this.song.duration = video.duration;
+      this.render();
+    }
 
     this.fillInDetails();
     this.place();
