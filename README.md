@@ -20,6 +20,18 @@ A free, open source Chrome extension that adds practice tools under YouTube vide
 | **Speed trainer** | Starts a loop slowly and speeds up as you repeat. |
 | **Saved songs** | Key, speed, loops and notes are kept for each song and listed in the popup. You can save them to a backup file. |
 
+## Install
+
+Works in Chrome, version 116 or later.
+
+Most people should [add Loopkeeper from the Chrome Web Store](https://chromewebstore.google.com/detail/loopkeeper-change-key-slo/emiolciadmnhkcojbbpeclkajbhlokjb), which keeps it up to date. To work on the code:
+
+1. Run `npm install` and `npm run build`.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Choose **Load unpacked** and select the `dist` folder.
+
+`npm test` runs the unit tests. `npm run test:e2e` runs the extension in Chrome on a copy of a YouTube page, and measures the key change by its frequency. `site/` is the website, and `node scripts/store.mjs` redraws the pictures.
+
 ## Privacy
 
 Everything stays in your browser. There is no server, no account and no tracking. The extension runs only on www.youtube.com and asks for one permission, `storage`, to remember your songs.
@@ -28,16 +40,6 @@ Everything stays in your browser. There is no server, no account and no tracking
 
 - It works on regular YouTube videos, not on Shorts, live streams or YouTube Music.
 - Only one extension can control a video's sound. Another pitch or volume extension can block the key change.
-
-## Build it yourself
-
-Most people should [install it from the store](https://chromewebstore.google.com/detail/loopkeeper-change-key-slo/emiolciadmnhkcojbbpeclkajbhlokjb), which keeps it up to date. To work on the code:
-
-1. Run `npm install` and `npm run build`.
-2. Open `chrome://extensions` and turn on **Developer mode**.
-3. Choose **Load unpacked** and select the `dist` folder.
-
-`npm test` runs the unit tests. `npm run test:e2e` runs the extension in Chrome on a copy of a YouTube page, and measures the key change by its frequency. `site/` is the website, and `node scripts/store.mjs` redraws the pictures.
 
 ## Problems and ideas
 
